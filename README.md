@@ -19,6 +19,12 @@ I build practical AI systems across language, speech, retrieval, computer vision
 ### MCP and agentic RAG
 Built an MCP-based retrieval system for searching large document collections, with cited answers. The public [MCP-AI-AGENTS repository](https://github.com/Rupithkumar/MCP-AI-AGENTS) includes MCP agent and RAG assistant projects.
 
+### Invoice extraction and evaluation
+
+I built an OCR pipeline that checks invoice totals and flags uncertain documents for review. On a held-out synthetic set of 150 invoices, the repair variant extracted every evaluated field correctly on 80.7% of documents. Another 2.7% contained an error that passed the checks. The evaluation breaks these errors down by field and scan quality.
+
+[Implementation](https://github.com/Rupithkumar/MCP-AI-AGENTS/tree/main/invoice-reader) · [Evaluation and limitations](https://github.com/Rupithkumar/MCP-AI-AGENTS/blob/main/invoice-reader/RESULTS.md)
+
 ### AI-centric autonomous operating system
 Team lead and Smart India Hackathon 2025 finalist. Designed an AI operating-system prototype with a PPO process scheduler, a VAE/LSTM world model, reward control and anomaly detection.
 
