@@ -31,12 +31,14 @@ Team lead and Smart India Hackathon 2025 finalist. Designed an AI operating-syst
 ### MedIntel AI
 Co-authored IEEE research on a multimodal healthcare assistant. The system used a local, quantized TinyLlama model, Whisper-small, NLLB-200 translation and OpenFDA checks.
 
-## More projects
+## Reproduce an experiment
 
-- [Large Language Model projects](https://github.com/Rupithkumar/Large-language-model)
-- [Machine learning projects](https://github.com/Rupithkumar/Machine_learning_projects)
-- [Artificial intelligence projects](https://github.com/Rupithkumar/Artificial-Intelligence-projects)
-- [Personal portfolio source](https://github.com/Rupithkumar/Rupithkumar.github.io)
+| Project | What you can verify |
+| --- | --- |
+| [PyTorch image and tabular classifiers](https://github.com/Rupithkumar/Deep-Learning) | The MNIST CNN classified 9,616 of 10,000 test images correctly after one CPU training epoch. The Iris experiment uses a separate, stratified 30-flower test split. |
+| [Reinforcement-learning experiments](https://github.com/Rupithkumar/Artificial-Intelligence-projects) | Nine training programs cover Atari, Box2D and MuJoCo. Set a seed and step budget, save a policy and record an evaluation episode. |
+| [LoRA fine-tuning](https://github.com/Rupithkumar/Large-language-model) | Train from local instruction data, save a PEFT adapter and generate a sample using the trained model. |
+| [Applied machine learning](https://github.com/Rupithkumar/Machine_learning_projects) | Run the tabular baselines and inspect the training-only preprocessing and chronological evaluation used in the relevant examples. |
 
 ## Background
 
